@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="dynamic-line-cross-detection — Project Banner" />
+</p>
+
 # Dynamic Line Cross Detection
 
 ## Detailed Summary
